@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alquds-website.github.io/sitemap.xml
